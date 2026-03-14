@@ -1,0 +1,102 @@
+[
+{
+"instruction": "How do I run a Streamlit app?",
+"response": "Run the command: streamlit run app.py"
+},
+{
+"instruction": "How to install Streamlit using pip?",
+"response": "Use the command: pip install streamlit"
+},
+{
+"instruction": "How to list files in Linux?",
+"response": "Use the command: ls"
+},
+{
+"instruction": "How to check current directory in Linux?",
+"response": "Use the command: pwd"
+},
+{
+"instruction": "How to create a new directory in Linux?",
+"response": "Use the command: mkdir directory_name"
+},
+{
+"instruction": "How to delete a file in Linux?",
+"response": "Use the command: rm filename"
+},
+{
+"instruction": "How to clone a Git repository?",
+"response": "Use the command: git clone repository_url"
+},
+{
+"instruction": "How to create a new Git branch?",
+"response": "Use the command: git checkout -b branch_name"
+},
+{
+"instruction": "How to check Git status?",
+"response": "Use the command: git status"
+},
+{
+"instruction": "How to commit changes in Git?",
+"response": "Use the command: git commit -m \"commit message\""
+},
+{
+"instruction": "How to push code to GitHub?",
+"response": "Use the command: git push origin branch_name"
+},
+{
+"instruction": "How to pull latest code from GitHub?",
+"response": "Use the command: git pull origin branch_name"
+},
+{
+"instruction": "How to list Kubernetes pods?",
+"response": "Use the command: kubectl get pods"
+},
+{
+"instruction": "How to check Kubernetes services?",
+"response": "Use the command: kubectl get services"
+},
+{
+"instruction": "How to describe a Kubernetes pod?",
+"response": "Use the command: kubectl describe pod pod_name"
+},
+{
+"instruction": "How to delete a Kubernetes pod?",
+"response": "Use the command: kubectl delete pod pod_name"
+},
+{
+"instruction": "How to build a Docker image?",
+"response": "Use the command: docker build -t image_name ."
+},
+{
+"instruction": "How to run a Docker container?",
+"response": "Use the command: docker run image_name"
+},
+{
+"instruction": "How to list running Docker containers?",
+"response": "Use the command: docker ps"
+},
+{
+"instruction": "How to stop a Docker container?",
+"response": "Use the command: docker stop container_id"
+},
+{
+"instruction": "Write a Python function to reverse a string",
+"response": "def reverse_string(s): return s[::-1]"
+},
+{
+"instruction": "Write Python code to read a CSV file using pandas",
+"response": "import pandas as pd\ndf = pd.read_csv('file.csv')"
+},
+{
+"instruction": "Write Python code to print Hello World",
+"response": "print(\"Hello World\")"
+},
+{
+"instruction": "Write Python code to create a list",
+"response": "my_list = [1, 2, 3, 4]"
+},
+{
+"instruction": "Write Python code to loop through a list",
+"response": "for item in my_list:\n    print(item)"
+}
+]
